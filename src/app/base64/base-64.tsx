@@ -162,10 +162,10 @@ export default function Base64() {
         </div>
       </div>
 
-      <section className="mt-4 flex flex-col gap-4 sm:flex-row">
-        <Field data-invalid={!!error}>
+      <section className="mt-4 flex min-w-0 flex-col gap-4 sm:flex-row">
+        <Field className="min-w-0 flex-1" data-invalid={!!error}>
           <Textarea
-            className="h-48 sm:min-h-92"
+            className="min-w-0"
             aria-invalid={!!error}
             value={input}
             onChange={(e) => handleInputChange(e.target.value)}
@@ -179,7 +179,7 @@ export default function Base64() {
         </Field>
 
         <Textarea
-          className="h-48 sm:min-h-92"
+          className="min-w-0 flex-1"
           value={output}
           readOnly
           placeholder={

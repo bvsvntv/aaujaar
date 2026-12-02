@@ -48,16 +48,16 @@ export default function MarkdownEditor() {
         </Button>
       </div>
 
-      <section className="mt-4 flex flex-col gap-4 sm:flex-row">
+      <section className="mt-4 flex min-w-0 flex-col gap-4 sm:flex-row">
         <Textarea
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          className="h-48 flex-1 sm:min-h-172"
+          className="min-w-0 flex-1"
           spellCheck={false}
         />
 
-        <div className="h-48 flex-1 overflow-y-scroll rounded-lg border px-2.5 py-2 sm:min-h-172">
-          <div className="prose">
+        <div className="min-h-[min(24rem,65dvh)] max-h-[75dvh] min-w-0 flex-1 overflow-y-auto rounded-lg border px-2.5 py-2">
+          <div className="prose max-w-none break-words">
             <ReactMarkdown remarkPlugins={[remarkGfm]}>{input}</ReactMarkdown>
           </div>
         </div>

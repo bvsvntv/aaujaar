@@ -146,7 +146,6 @@ export default function TypeInNepali() {
           ref={textareaRef}
           value={input}
           onChange={handleInput}
-          className="h-48 sm:min-h-92"
         />
       </section>
 
