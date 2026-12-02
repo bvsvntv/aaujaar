@@ -1,6 +1,6 @@
 import Footer from "@/components/common/footer"
 import { buttonVariants } from "@/components/ui/button"
-import { Binary, CodeXml, Languages } from "lucide-react"
+import { Binary, CodeXml, Languages, Timer } from "lucide-react"
 import Link from "next/link"
 
 const tools = [
@@ -18,6 +18,11 @@ const tools = [
     name: "Markdown Editor",
     route: "/markdown-editor",
     icon: <CodeXml data-icon="inline-start" />,
+  },
+  {
+    name: "Stop Watch",
+    route: "/stopwatch",
+    icon: <Timer data-icon="inline-start" />,
   },
 ]
 
