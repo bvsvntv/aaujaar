@@ -20,8 +20,8 @@ const tools = [
     icon: <CodeXml data-icon="inline-start" />,
   },
   {
-    name: "Stop Watch",
-    route: "/stopwatch",
+    name: "Timer",
+    route: "/timer",
     icon: <Timer data-icon="inline-start" />,
   },
 ]
