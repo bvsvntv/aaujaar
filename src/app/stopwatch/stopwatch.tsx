@@ -1,6 +1,8 @@
 import SectionHeader from "@/components/common/section-header"
 import { Button } from "@/components/ui/button"
 import { CirclePause, Play, RotateCcw } from "lucide-react"
+import { Field, FieldLabel } from "@/components/ui/field"
+import { Input } from "@/components/ui/input"
 
 export default function StopWatch() {
   return (
@@ -8,6 +10,42 @@ export default function StopWatch() {
       <SectionHeader header="Stop Watch" description="Simple Stop Watch" />
 
       <div className="mx-auto mt-8 w-full">
+        <div className="flex gap-2 space-y-6">
+          <Field>
+            <FieldLabel htmlFor="timer-hour" className="text-base sm:text-lg">
+              Hours
+            </FieldLabel>
+            <Input
+              id="timer-hour"
+              className="h-14 rounded-lg text-center text-base sm:h-16 sm:text-xl"
+              type="number"
+              placeholder="00"
+            />
+          </Field>
+          <Field>
+            <FieldLabel htmlFor="timer-hour" className="text-base sm:text-lg">
+              Minutes
+            </FieldLabel>
+            <Input
+              id="timer-hour"
+              className="h-14 rounded-lg text-center text-base sm:h-16 sm:text-xl"
+              type="number"
+              placeholder="00"
+            />
+          </Field>
+          <Field>
+            <FieldLabel htmlFor="timer-hour" className="text-base sm:text-lg">
+              Seconds
+            </FieldLabel>
+            <Input
+              id="timer-hour"
+              className="h-14 rounded-lg text-center text-2xl sm:h-16 sm:text-xl"
+              type="number"
+              placeholder="00"
+            />
+          </Field>
+        </div>
+
         <div className="flex h-52 items-center justify-center rounded-lg border border-input px-4 sm:h-60 lg:h-64">
           <div className="flex items-end">
             <h1 className="text-8xl font-bold tracking-tight text-foreground sm:text-9xl lg:text-[150px]">
